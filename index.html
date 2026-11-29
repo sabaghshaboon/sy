@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة صباغ وشعبون المحدودة المسؤولية - النسيج الآلي</title>
+    <!-- أيقونة الموقع الرسمية (اللوغو) -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/VYgHpGpc/Whats-App-Image-2026-11-05-at-04-02-33-1.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { cairo: ['Cairo', 'sans-serif'] },
+                    colors: {
+                        primary: '#1E3A8A', // الأزرق الملكي من الشعار
+                        secondary: '#047857', // الأخضر الزمردي من الشعار
+                    }
+                }
+            }
+        }
+    </script>
+    <style> 
+        body { font-family: 'Cairo', sans-serif; } 
+        .custom-img-ratio { aspect-ratio: 1000 / 1250; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col justify-between">
+
+    <!-- شريط معلومات التواصل العلوي -->
+    <div class="bg-slate-900 text-slate-200 text-xs py-2.5 px-4 border-b border-slate-800">
+        <div class="container mx-auto flex flex-wrap justify-between items-center gap-3">
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="https://maps.app.goo.gl/fNtA2bv7YhkpMU629" target="_blank" class="hover:text-emerald-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                    <span>حمص - المدينة الصناعية بحسياء - المنطقة النسيجية</span>
+                </a>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="mailto:SABAGH.SHABOON.HR@gmail.com" class="hover:text-emerald-400 transition flex items-center gap-1.5 font-mono">
+                    <i class="fa-solid fa-envelope text-emerald-400"></i>
+                    <span>SABAGH.SHABOON.HR@gmail.com</span>
+                </a>
+                <span class="text-slate-600">|</span>
+                <div class="flex items-center gap-3">
+                    <a href="https://www.facebook.com/SabbaghChabounTextileCo/" target="_blank" class="hover:text-blue-400 transition" title="فيسبوك"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                    <a href="https://www.instagram.com/sabbaghchabountextile/" target="_blank" class="hover:text-pink-400 transition" title="إنستغرام"><i class="fa-brands fa-instagram text-sm"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="bg-primary text-white shadow-lg border-b-4 border-secondary">
+        <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-4 cursor-pointer" onclick="showHome()">
+                <!-- شعار الشركة (اللوغو الجديد) -->
+                <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center overflow-hidden shadow-md p-1">
+                    <img src="https://i.ibb.co/VYgHpGpc/Whats-App-Image-2026-11-05-at-04-02-33-1.jpg" alt="شعار الشركة" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-wide">شركة صباغ وشعبون المحدودة المسؤولية</h1>
+                    <span class="text-xs text-emerald-300 font-semibold tracking-wider">قسم النسيج الآلي والصباغة والخياطة</span>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <button onclick="showHome()" class="bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-xl font-bold text-xs shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-house"></i> الرئيسية
+                </button>
+                <a href="https://maps.app.goo.gl/fNtA2bv7YhkpMU629" target="_blank" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl font-bold text-xs shadow transition flex items-center gap-2 border border-slate-700">
+                    <i class="fa-solid fa-map-location-dot text-emerald-400"></i> الخريطة
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-10 flex-grow max-w-6xl">
+        
+        <!-- القسم الرئيسي: عن الشركة والمنتجات والمعرض -->
+        <div id="homeSection" class="space-y-12">
+            
+            <!-- صورة الغلاف الرسمية في أعلى الصفحة -->
+            <div class="w-full bg-white rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-200">
+                <img src="https://i.ibb.co/S77Qx9TK/730731724-122098569567376935-2750365877594751120-n.jpg" alt="صورة غلاف شركة صباغ وشعبون" class="w-full h-auto max-h-[450px] object-cover">
+            </div>
+
+            <!-- بنر الترحيب والتعريف بالشركة -->
+            <div class="bg-white rounded-3xl p-8 md:p-12 border border-slate-200 shadow-xl text-center space-y-6 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 pointer-events-none"></div>
+                <!-- الشعار داخل البنر الترحيبي -->
+                <div class="inline-block p-3 bg-white rounded-3xl shadow-md w-20 h-20 mx-auto overflow-hidden border border-slate-100 flex items-center justify-center">
+                    <img src="https://i.ibb.co/VYgHpGpc/Whats-App-Image-2026-11-05-at-04-02-33-1.jpg" alt="شعار الشركة" class="w-full h-full object-contain">
+                </div>
+                <span class="text-xs font-bold text-secondary uppercase tracking-widest block">رحلة تمتد لأكثر من 80 عاماً من الخبرة والجودة والالتزام في عالم النسيج</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-primary">شركة صباغ وشعبون المحدودة المسؤولية</h2>
+                <p class="text-slate-800 font-bold text-lg">جودة تصنع الفرق.. وثقة تدوم عبر الأجيال.</p>
+                <p class="text-slate-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+                    شراكة موثوقة عالمياً في صناعة وتوريد أجود المنسوجات والمفروشات القطنية.
+                </p>
+                <div class="pt-4 flex flex-wrap justify-center gap-4">
+                    <button onclick="openApplicationPortal()" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-4 rounded-2xl shadow-lg transition text-base flex items-center gap-3">
+                        <i class="fa-solid fa-paper-plane"></i> انضم إلى فريق عملنا (تقديم على الوظيفة)
+                    </button>
+                    <a href="mailto:SABAGH.SHABOON.HR@gmail.com" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold px-6 py-4 rounded-2xl shadow-sm transition text-base flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-secondary"></i> تواصل معنا اليوم للاستفسار عن منتجاتنا وطلبات التصدير
+                    </a>
+                </div>
+            </div>
+
+            <!-- نبذة عن الشركة (من نحن) -->
+            <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+                <h3 class="text-2xl font-extrabold text-primary border-b border-slate-100 pb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-building text-secondary"></i> نبذة عن الشركة (من نحن)
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs md:text-sm text-slate-600 leading-relaxed">
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 space-y-2">
+                        <strong class="text-primary block font-bold text-base"><i class="fa-solid fa-history"></i> انطلاقة متجددة وعراقة متأصلة:</strong>
+                        <p>بدأت مسيرتنا في قطاع النسيج منذ عام 1940، وتتويجاً لهذه العقود الطويلة من التطوير والخبرة، انطلقت شركة صباغ وشعبون للنسيج الآلي لتلبي أعلى معايير الجودة العالمية وتخدم عملاءنا محلياً وعالمياً.</p>
+                    </div>
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 space-y-2">
+                        <strong class="text-primary block font-bold text-base"><i class="fa-solid fa-globe"></i> التزام بالمعايير العالمية:</strong>
+                        <p>نفتخر بتقديم خط إنتاج متكامل يضم أحدث التقنيات في صباغ وتصنيع الأقمشة، المفروشات القطنية، والبطانيات المصممة خصيصاً لتناسب تطلعات الأسواق الدولية.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مميزات الشركة (لماذا تختارنا؟) -->
+            <div class="space-y-6">
+                <div class="text-center space-y-2">
+                    <h3 class="text-2xl font-extrabold text-primary">مميزات الشركة (لماذا تختارنا؟)</h3>
+                    <p class="text-slate-500 text-xs">قيم نلتزم بها لتكون خياركم الأول والأمثل في عالم النسيج:</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 bg-primary/10 text-primary rounded-2xl flex items-center justify-center text-xl mx-auto font-bold"><i class="fa-solid fa-award"></i></div>
+                        <h4 class="font-bold text-slate-900 text-sm">خبرة عريقة</h4>
+                        <p class="text-xs text-slate-500">أكثر من 80 عاماً من الإتقان والريادة في صناعة النسيج.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-2xl flex items-center justify-center text-xl mx-auto font-bold"><i class="fa-solid fa-gem"></i></div>
+                        <h4 class="font-bold text-slate-900 text-sm">جودة بلا تنازل</h4>
+                        <p class="text-xs text-slate-500">التزام تام بمعايير التصدير والجودة العالية في كافة مراحل التصنيع (من الخامات وحتى المنتج النهائي).</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 bg-primary/10 text-primary rounded-2xl flex items-center justify-center text-xl mx-auto font-bold"><i class="fa-solid fa-truck-fast"></i></div>
+                        <h4 class="font-bold text-slate-900 text-sm">معايير تصديرية</h4>
+                        <p class="text-xs text-slate-500">نلبي متطلبات العملاء الدوليين والمحليين بخط إنتاج متطور ومستدام.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-2xl flex items-center justify-center text-xl mx-auto font-bold"><i class="fa-solid fa-handshake"></i></div>
+                        <h4 class="font-bold text-slate-900 text-sm">ثقة وموثوقية</h4>
+                        <p class="text-xs text-slate-500">شراكات مستدامة قائمة على الشفافية وثقة عملائنا في جميع أنحاء العالم.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم المخصص للصور الأربع الكبيرة (1000 × 1250 بكسل) -->
+            <div class="bg-white rounded-3xl p-6 md:p-8 border-2 border-primary/20 shadow-lg space-y-6">
+                <div class="text-center space-y-1">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                    <div class="overflow-hidden rounded-3xl shadow-md border-2 border-slate-200 bg-slate-100 group">
+                        <img src="https://i.ibb.co/xtL4ZnXC/IMG-20261115-WA0019-1.jpg" alt="صورة مميزة 1" class="w-full custom-img-ratio object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="overflow-hidden rounded-3xl shadow-md border-2 border-slate-200 bg-slate-100 group">
+                        <img src="https://i.ibb.co/tT5gTBpP/IMG-20261115-WA0023-1.jpg" alt="صورة مميزة 2" class="w-full custom-img-ratio object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="overflow-hidden rounded-3xl shadow-md border-2 border-slate-200 bg-slate-100 group">
+                        <img src="https://i.ibb.co/kgwhLYDK/IMG-20261115-WA0025-1.jpg" alt="صورة مميزة 3" class="w-full custom-img-ratio object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="overflow-hidden rounded-3xl shadow-md border-2 border-slate-200 bg-slate-100 group">
+                        <img src="https://i.ibb.co/pB5cSwSP/IMG-20261115-WA0020-1.jpg" alt="صورة مميزة 4" class="w-full custom-img-ratio object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                </div>
+            </div>
+
+            <!-- معرض الصور البقية -->
+            <div class="space-y-6">
+                <div class="text-center space-y-2">
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">معرض الصور </span>
+                    <h3 class="text-xl font-extrabold text-primary">تشكيلة واسعة ... وجودة واحدة</h3>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/XZJQN3b0/92dccabd-48a6-45f5-b717-943efba68b55.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/FbDzwqBg/39476ff6-ca5d-4e53-b553-7ebf53ec8591.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/jv56Jqtb/a5521674-0fbc-454a-8fee-46aa166d6af9.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/fdsRSy0z/b52441c4-9700-4bb4-8d74-010cba17e494.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/rKJTRb22/c51ec295-b540-4413-a035-0fef3ead9558.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/Lz6RxncZ/e3951f09-685e-4a14-bac7-519f21b8c915.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/xt3Ff8Zk/14eb9d5e-4bce-488e-92cb-9317a3c349fb.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/ym0hXF9z/05df5709-d5b0-4720-bd65-d170d8c5f00d.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/4wBGRD56/3e3a02e6-1af0-47b7-affb-6d27917a598a.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/j9HSfp0d/2e813843-ee12-4561-8e82-8416629892fa.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/TMqtvkcL/2a82027f-f0f9-4c52-ae48-a6689f1a5f4c.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                    <div class="overflow-hidden rounded-2xl shadow-sm border border-slate-200 bg-white group h-48"><img src="https://i.ibb.co/bjmH2Qx8/1c449972-1071-4b53-83bb-7750539512b0.jpg" alt="صورة من المصنع" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+                </div>
+            </div>
+
+            <!-- قسم منتجاتنا وخدماتنا الصناعية -->
+            <div class="space-y-6">
+                <div class="text-center space-y-2">
+                    <h3 class="text-2xl font-extrabold text-primary">تصفح تشكيلتنا الواسعة من المنسوجات القطنية عالية الجودة</h3>
+                    <p class="text-slate-500 text-xs">تعرف على الأقسام الرئيسية التي تصنع تميزنا في السوق:</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded-2xl flex items-center justify-center text-xl font-bold"><i class="fa-solid fa-network-wired"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900">قسم النسيج الآلي</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">إنتاج الأقمشة على أحدث الأنوال الآلية المتطورة مع عمليات السدي والزوي الدقيقة لضمان متانة وجودة الخيوط.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="w-12 h-12 bg-emerald-100 text-secondary rounded-2xl flex items-center justify-center text-xl font-bold"><i class="fa-solid fa-droplet"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900">قسم المصبغة والتمبلر</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">صباغة الأقمشة بأفضل المواد وأحدث ماكينات الصباغة والتنبلر والعصارة والرام لثبات الألوان ولمعانها المتميز.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded-2xl flex items-center justify-center text-xl font-bold"><i class="fa-solid fa-shirt"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900">قسم الخياطة والتغليف</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">تجهيز وخياطة المنتجات النهائية بدرازة عالية الدقة وقص طول وعرض احترافي مع التعبئة والتغليف الآمن.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة معلومات التواصل والعنوان الرسمي -->
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
+                <h3 class="text-base font-extrabold text-primary mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-address-card text-secondary"></i> معلومات التواصل والعنوان الرسمي
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                    <a href="https://maps.app.goo.gl/fNtA2bv7YhkpMU629" target="_blank" class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 transition">
+                        <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center text-lg shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                        <div><span class="text-slate-400 block mb-0.5">العنوان:</span><strong class="text-slate-800">حمص - المدينة الصناعية بحسياء - المنطقة النسيجية</strong></div>
+                    </a>
+
+                    <a href="mailto:SABAGH.SHABOON.HR@gmail.com" class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 transition">
+                        <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center text-lg shrink-0"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="overflow-hidden"><span class="text-slate-400 block mb-0.5">البريد الإلكتروني:</span><strong class="text-slate-800 font-mono truncate block">SABAGH.SHABOON.HR@gmail.com</strong></div>
+                    </a>
+                </div>
+
+                <!-- أزرار مواقع التواصل الاجتماعي -->
+                <div class="pt-2 flex flex-wrap items-center justify-center gap-4 border-t border-slate-100">
+                    <span class="text-xs font-bold text-slate-700">تابعونا على منصات التواصل الاجتماعي:</span>
+                    <a href="https://www.facebook.com/SabbaghChabounTextileCo/" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2">
+                        <i class="fa-brands fa-facebook-f"></i> صفحة الفيسبوك
+                    </a>
+                    <a href="https://www.instagram.com/sabbaghchabountextile/" target="_blank" class="bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 hover:opacity-90 text-white px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2">
+                        <i class="fa-brands fa-instagram"></i> حساب الإنستغرام
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- قسم اختيار الأقسام (بوابة التوظيف) -->
+        <div id="selectionSection" class="hidden space-y-6">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-primary">اختر القسم الوظيفي</h2>
+                    <p class="text-slate-600 text-xs">يرجى اختيار القسم المناسب لعرض استمارة التوظيف الخاصة به:</p>
+                </div>
+                <button onclick="showHome()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-right"></i> العودة للرئيسية
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- القسم الإداري والخدمات المساندة -->
+                <div onclick="selectDepartment('administrative')" class="bg-white hover:bg-primary/5 border-2 border-slate-200 hover:border-primary rounded-3xl p-6 shadow-sm hover:shadow-md transition cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded-2xl flex items-center justify-center text-xl mb-4 group-hover:bg-primary group-hover:text-white transition"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-primary transition mb-1">القسم الإداري والخدمات المساندة</h3>
+                        <p class="text-xs text-slate-500">مدير مخازن، محاسب، موظف استقبال، IT، حارس أمن، سائق، بوفيه.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between text-xs font-bold text-primary"><span>تعبئة الطلب</span><i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition"></i></div>
+                </div>
+
+                <!-- قسم المستودع -->
+                <div onclick="selectDepartment('warehouse')" class="bg-white hover:bg-primary/5 border-2 border-slate-200 hover:border-primary rounded-3xl p-6 shadow-sm hover:shadow-md transition cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded-2xl flex items-center justify-center text-xl mb-4 group-hover:bg-primary group-hover:text-white transition"><i class="fa-solid fa-warehouse"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-primary transition mb-1">طلب توظيف – قسم المستودع</h3>
+                        <p class="text-xs text-slate-500">أمين مستودع، مساعد، عامل، استلام وتسليم، تجهيز الطلبات.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between text-xs font-bold text-primary"><span>تعبئة الطلب</span><i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition"></i></div>
+                </div>
+
+                <!-- قسم الخياطة -->
+                <div onclick="selectDepartment('sewing')" class="bg-white hover:bg-emerald-50 border-2 border-slate-200 hover:border-secondary rounded-3xl p-6 shadow-sm hover:shadow-md transition cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-100 text-secondary rounded-2xl flex items-center justify-center text-xl mb-4 group-hover:bg-secondary group-hover:text-white transition"><i class="fa-solid fa-shirt"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-secondary transition mb-1">طلب توظيف – قسم الخياطة</h3>
+                        <p class="text-xs text-slate-500">ماكينة درازة، قص طول وعرض، تنظيف، تعبئة وتغليف.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between text-xs font-bold text-secondary"><span>تعبئة الطلب</span><i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition"></i></div>
+                </div>
+
+                <!-- قسم المصبغة -->
+                <div onclick="selectDepartment('dyeing')" class="bg-white hover:bg-primary/5 border-2 border-slate-200 hover:border-primary rounded-3xl p-6 shadow-sm hover:shadow-md transition cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded-2xl flex items-center justify-center text-xl mb-4 group-hover:bg-primary group-hover:text-white transition"><i class="fa-solid fa-droplet"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-primary transition mb-1">طلب توظيف – قسم المصبغة</h3>
+                        <p class="text-xs text-slate-500">ماكينات الصباغة، التنبلر، العصارة، الرام، مشرف.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between text-xs font-bold text-primary"><span>تعبئة الطلب</span><i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition"></i></div>
+                </div>
+
+                <!-- قسم النسيج -->
+                <div onclick="selectDepartment('weaving')" class="bg-white hover:bg-emerald-50 border-2 border-slate-200 hover:border-secondary rounded-3xl p-6 shadow-sm hover:shadow-md transition cursor-pointer group flex flex-col justify-between sm:col-span-2">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-100 text-secondary rounded-2xl flex items-center justify-center text-xl mb-4 group-hover:bg-secondary group-hover:text-white transition"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 group-hover:text-secondary transition mb-1">طلب توظيف – قسم النسيج</h3>
+                        <p class="text-xs text-slate-500">عامل أنوال، سدي، زوي، مساعد صالي، مهندس نسيج وميكانيك.</p>
+                    </div>
+                    <div class="mt-6 flex items-center justify-between text-xs font-bold text-secondary"><span>تعبئة الطلب</span><i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- استمارة القسم الإداري والخدمات المساندة -->
+        <div id="administrativeFormSection" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">شركة صباغ وشعبون للنسيج الآلي</span>
+                    <h2 class="text-2xl font-extrabold text-primary">نموذج طلب توظيف – القسم الإداري والخدمات المساندة</h2>
+                </div>
+                <button onclick="openApplicationPortal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2"><i class="fa-solid fa-arrow-right"></i> العودة للأقسام</button>
+            </div>
+            <form id="administrativeForm" onsubmit="submitApplication(event, 'administrative')" class="space-y-6">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-user"></i> أولاً: المعلومات الشخصية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">1. الاسم الثلاثي *</label><input type="text" id="ad_fullName" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">2. تاريخ الميلاد *</label><input type="date" id="ad_birthDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">3. العمر *</label><input type="number" id="ad_age" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">4. الجنس *</label><select id="ad_gender" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="ذكر">ذكر</option><option value="أنثى">أنثى</option></select></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">5. الحالة الاجتماعية *</label><select id="ad_maritalStatus" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="أعزب">أعزب</option><option value="متزوج">متزوج</option></select></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">6. مكان السكن *</label><input type="text" id="ad_address" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">7. رقم الهاتف *</label><input type="text" id="ad_phone" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">8. المستوى التعليمي *</label><input type="text" id="ad_education" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div class="sm:col-span-2"><label class="block text-slate-700 font-bold mb-1">9. الاختصاص الدراسي *</label><input type="text" id="ad_major" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> ثانياً: الوظيفة المطلوبة (حدد وظيفة واحدة)</h3>
+                    <div class="space-y-3">
+                        <span class="text-xs font-bold text-secondary block">القسم الإداري:</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدير مخازن" checked class="text-primary"><span class="font-bold text-slate-800">مدير مخازن</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="أمين مخزون" class="text-primary"><span class="font-bold text-slate-800">أمين مخزون</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدير تسويق وعلاقات عامة" class="text-primary"><span class="font-bold text-slate-800">مدير تسويق وعلاقات عامة</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدير مبيعات" class="text-primary"><span class="font-bold text-slate-800">مدير مبيعات</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدير إنتاج" class="text-primary"><span class="font-bold text-slate-800">مدير إنتاج</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدير تخطيط ومتابعة إنتاج" class="text-primary"><span class="font-bold text-slate-800">مدير تخطيط ومتابعة إنتاج</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مدخل بيانات (Data Entry)" class="text-primary"><span class="font-bold text-slate-800">مدخل بيانات (Data Entry)</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="موظف استقبال" class="text-primary"><span class="font-bold text-slate-800">موظف استقبال</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مسؤول تقنية معلومات (IT)" class="text-primary"><span class="font-bold text-slate-800">مسؤول تقنية معلومات (IT)</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="أمين صندوق" class="text-primary"><span class="font-bold text-slate-800">أمين صندوق</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="محاسب" class="text-primary"><span class="font-bold text-slate-800">محاسب</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="مسؤول موارد بشرية (HR)" class="text-primary"><span class="font-bold text-slate-800">مسؤول موارد بشرية (HR)</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer sm:col-span-2"><input type="radio" name="ad_desiredJob" value="مدير مالي" class="text-primary"><span class="font-bold text-slate-800">مدير مالي</span></label>
+                        </div>
+
+                        <span class="text-xs font-bold text-secondary block pt-3">قسم الخدمات المساندة:</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="حارس أمن داخلي" class="text-primary"><span class="font-bold text-slate-800">حارس أمن داخلي</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="سائق عمومي" class="text-primary"><span class="font-bold text-slate-800">سائق عمومي</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="عامل تنظيف" class="text-primary"><span class="font-bold text-slate-800">عامل تنظيف</span></label>
+                            <label class="flex items-center gap-2.5 bg-white p-2.5 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="ad_desiredJob" value="عاملة بوفيه" class="text-primary"><span class="font-bold text-slate-800">عاملة بوفيه</span></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-award"></i> ثالثاً: الخبرات والمعلومات المهنية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">10. سنوات الخبرة</label><input type="text" id="ad_expYears" value="0" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">11. آخر مكان عمل</label><input type="text" id="ad_prevWork" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">12. الراتب السابق</label><input type="text" id="ad_lastSalary" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">13. الراتب المتوقع *</label><input type="text" id="ad_expectedSalary" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">14. تاريخ إمكانية المباشرة *</label><input type="date" id="ad_startDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+
+                <div class="bg-amber-50/60 p-5 rounded-2xl border border-amber-200 space-y-2 text-xs">
+                    <h4 class="font-extrabold text-amber-900"><i class="fa-solid fa-circle-info"></i> رابعاً: الوثائق المطلوبة (تُقدم عند المقابلة أو عبر البريد SABAGH.SHABOON.HR@gmail.com):</h4>
+                    <ul class="list-disc list-inside text-amber-800 space-y-1">
+                        <li>سيرة ذاتية حديثة (CV).</li>
+                        <li>صورة عن الهوية الشخصية.</li>
+                        <li>صورة عن الشهادات العلمية.</li>
+                        <li>شهادات الخبرة إن وجدت.</li>
+                    </ul>
+                </div>
+
+                <div class="pt-4 flex justify-end"><button type="submit" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md transition text-sm flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التوظيف الإداري</button></div>
+            </form>
+        </div>
+
+        <!-- استمارة قسم المستودع -->
+        <div id="warehouseFormSection" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">شركة صباغ وشعبون للنسيج الآلي</span>
+                    <h2 class="text-2xl font-extrabold text-primary">طلب توظيف – قسم المستودع</h2>
+                </div>
+                <button onclick="openApplicationPortal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2"><i class="fa-solid fa-arrow-right"></i> العودة للأقسام</button>
+            </div>
+            <form id="warehouseForm" onsubmit="submitApplication(event, 'warehouse')" class="space-y-6">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-user"></i> أولاً: المعلومات الشخصية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الاسم الثلاثي *</label><input type="text" id="wh_fullName" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">العمر *</label><input type="number" id="wh_age" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">رقم الهاتف *</label><input type="text" id="wh_phone" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">مكان السكن *</label><input type="text" id="wh_address" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">المستوى التعليمي *</label><input type="text" id="wh_education" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">الحالة الاجتماعية *</label><select id="wh_maritalStatus" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="أعزب">أعزب</option><option value="متزوج">متزوج</option></select></div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> ثانياً: الوظيفة المطلوبة</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wh_desiredJob" value="أمين مستودع" checked class="text-primary"><span class="font-bold text-slate-800">أمين مستودع</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wh_desiredJob" value="مساعد أمين مستودع" class="text-primary"><span class="font-bold text-slate-800">مساعد أمين مستودع</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wh_desiredJob" value="عامل مستودع" class="text-primary"><span class="font-bold text-slate-800">عامل مستودع</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wh_desiredJob" value="مسؤول استلام وتسليم البضائع" class="text-primary"><span class="font-bold text-slate-800">مسؤول استلام وتسليم البضائع</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer sm:col-span-2"><input type="radio" name="wh_desiredJob" value="مسؤول ترتيب وتجهيز الطلبات" class="text-primary"><span class="font-bold text-slate-800">مسؤول ترتيب وتجهيز الطلبات</span></label>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-award"></i> ثالثاً: الخبرات العملية والمؤهلات</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">خبرة سابقة؟</label><select id="wh_hasExperience" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="نعم">نعم</option><option value="لا" selected>لا</option></select></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">عدد سنوات الخبرة</label><input type="text" id="wh_expYears" value="0" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">مكان العمل السابق</label><input type="text" id="wh_prevWork" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none"></div>
+                    </div>
+                    <div><label class="block text-slate-700 font-bold mb-1 text-xs">المهنة السابقة</label><input type="text" id="wh_prevJobTitle" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none text-xs"></div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-file-invoice-dollar"></i> رابعاً: معلومات التوظيف</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الراتب المتوقع *</label><input type="text" id="wh_expectedSalary" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">تاريخ إمكانية المباشرة *</label><input type="date" id="wh_startDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+                <div class="pt-4 flex justify-end"><button type="submit" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md transition text-sm flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التوظيف لقسم المستودع</button></div>
+            </form>
+        </div>
+
+        <!-- استمارة قسم الخياطة -->
+        <div id="sewingFormSection" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">شركة صباغ وشعبون للنسيج الآلي</span>
+                    <h2 class="text-2xl font-extrabold text-primary">طلب توظيف – قسم الخياطة</h2>
+                </div>
+                <button onclick="openApplicationPortal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2"><i class="fa-solid fa-arrow-right"></i> العودة للأقسام</button>
+            </div>
+            <form id="sewingForm" onsubmit="submitApplication(event, 'sewing')" class="space-y-6">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-user"></i> أولاً: المعلومات الشخصية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الاسم الثلاثي *</label><input type="text" id="sw_fullName" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">العمر *</label><input type="number" id="sw_age" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">رقم الهاتف *</label><input type="text" id="sw_phone" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">مكان السكن *</label><input type="text" id="sw_address" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">المستوى التعليمي *</label><input type="text" id="sw_education" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">الحالة الاجتماعية *</label><select id="sw_maritalStatus" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="أعزب">أعزب</option><option value="متزوج">متزوج</option></select></div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> ثانياً: الوظيفة المطلوبة</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة ماكينة درازة" checked class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة ماكينة درازة</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة قص طول" class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة قص طول</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة قص عرض" class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة قص عرض</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة تنظيف" class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة تنظيف</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة تعبئة" class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة تعبئة</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="sw_desiredJob" value="عامل/عاملة تغليف" class="text-secondary"><span class="font-bold text-slate-800">عامل/عاملة تغليف</span></label>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-file-invoice-dollar"></i> رابعاً: معلومات التوظيف</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الراتب المتوقع *</label><input type="text" id="sw_expectedSalary" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">تاريخ إمكانية المباشرة *</label><input type="date" id="sw_startDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+                <div class="pt-4 flex justify-end"><button type="submit" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md transition text-sm flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التوظيف لقسم الخياطة</button></div>
+            </form>
+        </div>
+
+        <!-- استمارة قسم المصبغة -->
+        <div id="dyeingFormSection" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">شركة صباغ وشعبون للنسيج الآلي</span>
+                    <h2 class="text-2xl font-extrabold text-primary">طلب توظيف – قسم المصبغة</h2>
+                </div>
+                <button onclick="openApplicationPortal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2"><i class="fa-solid fa-arrow-right"></i> العودة للأقسام</button>
+            </div>
+            <form id="dyeingForm" onsubmit="submitApplication(event, 'dyeing')" class="space-y-6">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-user"></i> أولاً: المعلومات الشخصية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الاسم الثلاثي *</label><input type="text" id="dy_fullName" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">العمر *</label><input type="number" id="dy_age" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">رقم الهاتف *</label><input type="text" id="dy_phone" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">مكان السكن *</label><input type="text" id="dy_address" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">المستوى التعليمي *</label><input type="text" id="dy_education" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">الحالة الاجتماعية *</label><select id="dy_maritalStatus" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="أعزب">أعزب</option><option value="متزوج">متزوج</option></select></div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> ثانياً: الوظيفة المطلوبة</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="عامل على ماكينات الصباغة" checked class="text-primary"><span class="font-bold text-slate-800">عامل على ماكينات الصباغة</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="عامل على ماكينة التنبلر" class="text-primary"><span class="font-bold text-slate-800">عامل على ماكينة التنبلر</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="عامل على ماكينة العصارة" class="text-primary"><span class="font-bold text-slate-800">عامل على ماكينة العصارة</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="عامل على ماكينة الرام" class="text-primary"><span class="font-bold text-slate-800">عامل على ماكينة الرام</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="مساعد عامل في قسم المصبغة" class="text-primary"><span class="font-bold text-slate-800">مساعد عامل في قسم المصبغة</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="dy_desiredJob" value="مشرف في القسم المصبغة" class="text-primary"><span class="font-bold text-slate-800">مشرف في القسم المصبغة</span></label>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-file-invoice-dollar"></i> رابعاً: معلومات التوظيف</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الراتب المتوقع *</label><input type="text" id="dy_expectedSalary" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">تاريخ إمكانية المباشرة *</label><input type="date" id="dy_startDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+                <div class="pt-4 flex justify-end"><button type="submit" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md transition text-sm flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التوظيف لقسم المصبغة</button></div>
+            </form>
+        </div>
+
+        <!-- استمارة قسم النسيج -->
+        <div id="weavingFormSection" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider">شركة صباغ وشعبون للنسيج الآلي</span>
+                    <h2 class="text-2xl font-extrabold text-primary">طلب توظيف – قسم النسيج</h2>
+                </div>
+                <button onclick="openApplicationPortal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2"><i class="fa-solid fa-arrow-right"></i> العودة للأقسام</button>
+            </div>
+            <form id="weavingForm" onsubmit="submitApplication(event, 'weaving')" class="space-y-6">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-user"></i> أولاً: المعلومات الشخصية للمتقدم</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">الاسم الثلاثي *</label><input type="text" id="wv_fullName" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">تاريخ الميلاد *</label><input type="date" id="wv_birthDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">العمر *</label><input type="number" id="wv_age" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">رقم الهاتف *</label><input type="text" id="wv_phone" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">مكان السكن *</label><input type="text" id="wv_address" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">المستوى التعليمي *</label><input type="text" id="wv_education" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div class="sm:col-span-2"><label class="block text-slate-700 font-bold mb-1">الحالة الاجتماعية *</label><select id="wv_maritalStatus" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"><option value="أعزب">أعزب</option><option value="متزوج">متزوج</option></select></div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> ثانياً: الوظيفة المطلوبة</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="عامل أنوال" checked class="text-primary"><span class="font-bold text-slate-800">عامل أنوال</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="عامل سدي (مسدي)" class="text-primary"><span class="font-bold text-slate-800">عامل سدي (مسدي)</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="عامل زوي" class="text-primary"><span class="font-bold text-slate-800">عامل زوي</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="مساعد صالي" class="text-primary"><span class="font-bold text-slate-800">مساعد صالي</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="مهندس نسيج" class="text-primary"><span class="font-bold text-slate-800">مهندس نسيج</span></label>
+                        <label class="flex items-center gap-2.5 bg-white p-3 rounded-xl border border-slate-200 cursor-pointer"><input type="radio" name="wv_desiredJob" value="مهندس ميكانيكي و كهرباء" class="text-primary"><span class="font-bold text-slate-800">مهندس ميكانيكي و كهرباء</span></label>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h3 class="text-sm font-extrabold text-primary flex items-center gap-2"><i class="fa-solid fa-file-invoice-dollar"></i> رابعاً: معلومات إضافية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                        <div><label class="block text-slate-700 font-bold mb-1">آخر راتب تقاضيته</label><input type="text" id="wv_lastSalary" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">الراتب المتوقع *</label><input type="text" id="wv_expectedSalary" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                        <div><label class="block text-slate-700 font-bold mb-1">تاريخ إمكانية المباشرة بالعمل *</label><input type="date" id="wv_startDate" required class="w-full bg-white border border-slate-300 rounded-lg p-2.5 outline-none font-bold"></div>
+                    </div>
+                </div>
+                <div class="pt-4 flex justify-end"><button type="submit" class="bg-secondary hover:bg-emerald-700 text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md transition text-sm flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التوظيف لقسم النسيج</button></div>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- تذييل الصفحة العام -->
+    <footer class="bg-slate-900 text-slate-300 py-8 text-xs border-t-4 border-secondary mt-10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-right items-center">
+            <div>
+                <h4 class="font-extrabold text-white text-sm mb-2">شركة صباغ وشعبون المحدودة المسؤولية</h4>
+                <p class="text-slate-400 leading-relaxed">للنسيج الآلي والصباغة والخياطة - نسعى دائماً لاستقطاب الكفاءات والمهارات المتميزة للعمل ضمن بيئة صناعية متطورة.</p>
+                <div class="flex items-center justify-center md:justify-start gap-3 mt-3">
+                    <a href="https://www.facebook.com/SabbaghChabounTextileCo/" target="_blank" class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center hover:bg-blue-700 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/sabbaghchabountextile/" target="_blank" class="w-8 h-8 rounded-lg bg-pink-600 text-white flex items-center justify-center hover:bg-pink-700 transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-extrabold text-white text-sm mb-2">العنوان</h4>
+                <p class="text-slate-400 flex items-center justify-center md:justify-start gap-2">
+                    <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                    <span>حمص - المدينة الصناعية بحسياء - المنطقة النسيجية</span>
+                </p>
+                <a href="https://maps.app.goo.gl/fNtA2bv7YhkpMU629" target="_blank" class="inline-block mt-2 text-emerald-400 hover:underline font-bold">فتح الموقع على خرائط Google &larr;</a>
+            </div>
+            <div class="text-center md:text-left">
+                <p class="text-slate-500">منصة التوظيف الإلكترونية الرسمية</p>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 pt-6 mt-6 border-t border-slate-800 text-center text-slate-500">
+            <p>جميع الحقوق محفوظة © 2026 - شركة صباغ وشعبون المحدودة المسؤولية</p>
+        </div>
+    </footer>
+
+    <script>
+        const SHEETDB_API = 'https://sheetdb.io/api/v1/hf7vh67hbwb9q';
+
+        function showHome() {
+            hideAllSections();
+            document.getElementById('homeSection').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openApplicationPortal() {
+            hideAllSections();
+            document.getElementById('selectionSection').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectDepartment(deptKey) {
+            hideAllSections();
+            if (deptKey === 'administrative') document.getElementById('administrativeFormSection').classList.remove('hidden');
+            else if (deptKey === 'warehouse') document.getElementById('warehouseFormSection').classList.remove('hidden');
+            else if (deptKey === 'sewing') document.getElementById('sewingFormSection').classList.remove('hidden');
+            else if (deptKey === 'dyeing') document.getElementById('dyeingFormSection').classList.remove('hidden');
+            else if (deptKey === 'weaving') document.getElementById('weavingFormSection').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function hideAllSections() {
+            document.getElementById('homeSection').classList.add('hidden');
+            document.getElementById('selectionSection').classList.add('hidden');
+            document.getElementById('administrativeFormSection').classList.add('hidden');
+            document.getElementById('warehouseFormSection').classList.add('hidden');
+            document.getElementById('sewingFormSection').classList.add('hidden');
+            document.getElementById('dyeingFormSection').classList.add('hidden');
+            document.getElementById('weavingFormSection').classList.add('hidden');
+        }
+
+        // إرسال الطلب وحفظه في Google Sheets
+        async function submitApplication(event, dept) {
+            event.preventDefault();
+            let newApp = {};
+
+            if (dept === 'administrative') {
+                newApp = {
+                    "القسم": "القسم الإداري والخدمات المساندة",
+                    "الاسم الثلاثي": document.getElementById('ad_fullName').value,
+                    "الوظيفة المطلوبة": document.querySelector('input[name="ad_desiredJob"]:checked').value,
+                    "رقم الهاتف": document.getElementById('ad_phone').value,
+                    "العمر والسكن": document.getElementById('ad_age').value + ' سنة - ' + document.getElementById('ad_address').value,
+                    "الراتب المتوقع": document.getElementById('ad_expectedSalary').value,
+                    "تاريخ التقديم": new Date().toLocaleDateString('ar-SY')
+                };
+                document.getElementById('administrativeForm').reset();
+            }
+            else if (dept === 'warehouse') {
+                newApp = {
+                    "القسم": "قسم المستودع",
+                    "الاسم الثلاثي": document.getElementById('wh_fullName').value,
+                    "الوظيفة المطلوبة": document.querySelector('input[name="wh_desiredJob"]:checked').value,
+                    "رقم الهاتف": document.getElementById('wh_phone').value,
+                    "العمر والسكن": document.getElementById('wh_age').value + ' سنة - ' + document.getElementById('wh_address').value,
+                    "الراتب المتوقع": document.getElementById('wh_expectedSalary').value,
+                    "تاريخ التقديم": new Date().toLocaleDateString('ar-SY')
+                };
+                document.getElementById('warehouseForm').reset();
+            } 
+            else if (dept === 'sewing') {
+                newApp = {
+                    "القسم": "قسم الخياطة",
+                    "الاسم الثلاثي": document.getElementById('sw_fullName').value,
+                    "الوظيفة المطلوبة": document.querySelector('input[name="sw_desiredJob"]:checked').value,
+                    "رقم الهاتف": document.getElementById('sw_phone').value,
+                    "العمر والسكن": document.getElementById('sw_age').value + ' سنة - ' + document.getElementById('sw_address').value,
+                    "الراتب المتوقع": document.getElementById('sw_expectedSalary').value,
+                    "تاريخ التقديم": new Date().toLocaleDateString('ar-SY')
+                };
+                document.getElementById('sewingForm').reset();
+            }
+            else if (dept === 'dyeing') {
+                newApp = {
+                    "القسم": "قسم المصبغة",
+                    "الاسم الثلاثي": document.getElementById('dy_fullName').value,
+                    "الوظيفة المطلوبة": document.querySelector('input[name="dy_desiredJob"]:checked').value,
+                    "رقم الهاتف": document.getElementById('dy_phone').value,
+                    "العمر والسكن": document.getElementById('dy_age').value + ' سنة - ' + document.getElementById('dy_address').value,
+                    "الراتب المتوقع": document.getElementById('dy_expectedSalary').value,
+                    "تاريخ التقديم": new Date().toLocaleDateString('ar-SY')
+                };
+                document.getElementById('dyeingForm').reset();
+            }
+            else if (dept === 'weaving') {
+                newApp = {
+                    "القسم": "قسم النسيج",
+                    "الاسم الثلاثي": document.getElementById('wv_fullName').value,
+                    "الوظيفة المطلوبة": document.querySelector('input[name="wv_desiredJob"]:checked').value,
+                    "رقم الهاتف": document.getElementById('wv_phone').value,
+                    "العمر والسكن": document.getElementById('wv_age').value + ' سنة - ' + document.getElementById('wv_address').value,
+                    "الراتب المتوقع": document.getElementById('wv_expectedSalary').value,
+                    "تاريخ التقديم": new Date().toLocaleDateString('ar-SY')
+                };
+                document.getElementById('weavingForm').reset();
+            }
+
+            try {
+                let response = await fetch(SHEETDB_API, {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ data: [newApp] })
+                });
+
+                if (response.ok) {
+                    alert("تم إرسال طلب التوظيف بنجاح وحفظه في قاعدة البيانات الرسمية للشركة! شكراً لك.");
+                    showHome();
+                } else {
+                    alert("حدث خطأ، يرجى المحاولة مرة أخرى.");
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert("تأكد من اتصال الإنترنت.");
+            }
+        }
+    </script>
+</body>
+</html>

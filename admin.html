@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الإدارة الآمنة - شركة صباغ وشعبون</title>
+    <!-- أيقونة الموقع الرسمية -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/20jJMYsj/Whats-App-Image-2026-11-05-at-04-02-33-1.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { cairo: ['Cairo', 'sans-serif'] },
+                    colors: {
+                        primary: '#1E3A8A',
+                        secondary: '#047857',
+                    }
+                }
+            }
+        }
+    </script>
+    <style> body { font-family: 'Cairo', sans-serif; } </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col justify-between">
+
+    <!-- رأس صفحة الإدارة -->
+    <header class="bg-primary text-white shadow-lg border-b-4 border-secondary">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center p-1 shadow">
+                    <img src="https://i.ibb.co/20jJMYsj/Whats-App-Image-2026-11-05-at-04-02-33-1.jpg" alt="شعار" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h1 class="text-lg font-extrabold">بوابة إدارة الموارد البشرية</h1>
+                    <span class="text-xs text-emerald-300">شركة صباغ وشعبون المحدودة المسؤولية</span>
+                </div>
+            </div>
+            <a href="index.html" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2">
+                <i class="fa-solid fa-arrow-right"></i> العودة لموقع الشركة
+            </a>
+        </div>
+    </header>
+
+    <!-- المحتوى (نافذة تسجيل الدخول) -->
+    <main class="container mx-auto px-4 py-12 flex-grow max-w-md flex items-center justify-center">
+        
+        <!-- بطاقة تسجيل الدخول -->
+        <div id="loginCard" class="bg-white rounded-3xl p-8 w-full shadow-xl border border-slate-200 space-y-6 text-center">
+            <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center text-3xl mx-auto">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <div class="space-y-1">
+                <h3 class="text-2xl font-extrabold text-slate-900">تسجيل دخول الإدارة</h3>
+                <p class="text-slate-500 text-xs">يرجى إدخال بيانات الاعتماد الخاصة بمسؤول HR:</p>
+            </div>
+            <div class="space-y-4 text-right">
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1 text-xs">اسم المستخدم</label>
+                    <input type="text" id="adminUser" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm outline-none focus:border-primary font-bold" placeholder="أدخل اسم المستخدم">
+                </div>
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1 text-xs">كلمة المرور</label>
+                    <input type="password" id="adminPass" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm outline-none focus:border-primary font-bold" placeholder="أدخل كلمة المرور">
+                </div>
+            </div>
+
+            <!-- زر الدخول -->
+            <button onclick="verifyAdminLogin()" class="w-full bg-secondary hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition text-sm shadow-md">
+                دخول إلى لوحة التحكم
+            </button>
+        </div>
+
+        <!-- جدول طلبات التوظيف (يظهر بعد تسجيل الدخول الناجح) -->
+        <div id="adminPanel" class="hidden w-full max-w-6xl bg-white rounded-3xl p-6 md:p-8 shadow-xl border border-slate-200 space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wider">لوحة الإدارة الآمنة</span>
+                    <h2 class="text-xl md:text-2xl font-extrabold text-slate-900">سجل طلبات التوظيف </h2>
+                </div>
+                <button onclick="location.reload()" class="bg-rose-50 hover:bg-rose-100 text-rose-600 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج
+                </button>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-600 text-xs font-bold uppercase">
+                            <th class="py-3 px-3">القسم</th>
+                            <th class="py-3 px-3">الاسم الثلاثي</th>
+                            <th class="py-3 px-3">الوظيفة المطلوبة</th>
+                            <th class="py-3 px-3">رقم الهاتف</th>
+                            <th class="py-3 px-3">العمر والسكن</th>
+                            <th class="py-3 px-3">الراتب المتوقع</th>
+                            <th class="py-3 px-3">التاريخ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicationsTableBody" class="divide-y divide-slate-100 text-xs">
+                        <tr><td colspan="7" class="py-8 text-center text-slate-400">جاري جلب الطلبات...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="bg-slate-900 text-slate-300 py-6 text-xs border-t-4 border-secondary text-center">
+        <p>بوابة الإدارة الخاصة بـ شركة صباغ وشعبون © 2026</p>
+    </footer>
+
+    <script>
+        const SHEETDB_API = 'https://sheetdb.io/api/v1/hf7vh67hbwb9q';
+
+        // بيانات الدخول (اسم المستخدم وكلمة المرور)
+        const ADMIN_USER = 'admin';
+        const ADMIN_PASS = 'asdf1234';
+
+        async function verifyAdminLogin() {
+            const userInput = document.getElementById('adminUser').value;
+            const passInput = document.getElementById('adminPass').value;
+
+            if (userInput === ADMIN_USER && passInput === ADMIN_PASS) {
+                document.getElementById('loginCard').classList.add('hidden');
+                const panel = document.getElementById('adminPanel');
+                panel.classList.remove('hidden');
+                
+                document.querySelector('main').classList.remove('max-w-md');
+                document.querySelector('main').classList.add('max-w-7xl');
+
+                loadApplications();
+            } else {
+                alert("اسم المستخدم أو كلمة المرور غير صحيحة!");
+            }
+        }
+
+        async function loadApplications() {
+            const tbody = document.getElementById('applicationsTableBody');
+            tbody.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-slate-400">جاري جلب الطلبات من قاعدة البيانات...</td></tr>`;
+
+            try {
+                let response = await fetch(SHEETDB_API);
+                let data = await response.json();
+
+                tbody.innerHTML = '';
+
+                if (!data || data.length === 0) {
+                    tbody.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-slate-400">لا توجد طلبات مقدمة حتى الآن.</td></tr>`;
+                    return;
+                }
+
+                data.reverse().forEach((app) => {
+                    const tr = document.createElement('tr');
+                    tr.className = "hover:bg-slate-50 transition";
+                    tr.innerHTML = `
+                        <td class="py-3 px-3 font-bold text-primary">${app.القسم || '-'}</td>
+                        <td class="py-3 px-3 font-bold text-slate-900">${app.الاسم_الثلاثي || app['الاسم الثلاثي'] || '-'}</td>
+                        <td class="py-3 px-3 text-secondary font-bold">${app.الوظيفة_المطلوبة || app['الوظيفة المطلوبة'] || '-'}</td>
+                        <td class="py-3 px-3 font-mono">${app.رقم_الهاتف || app['رقم الهاتف'] || '-'}</td>
+                        <td class="py-3 px-3">${app.العمر_والسكن || app['العمر والسكن'] || '-'}</td>
+                        <td class="py-3 px-3 font-bold text-emerald-600">${app.الراتب_المتوقع || app['الراتب المتوقع'] || '-'}</td>
+                        <td class="py-3 px-3 text-slate-500">${app.تاريخ_التقديم || app['تاريخ التقديم'] || '-'}</td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            } catch (error) {
+                console.error('Error fetching data:', error);
+                tbody.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-rose-500">حدث خطأ في تحميل الطلبات من قاعدة البيانات.</td></tr>`;
+            }
+        }
+    </script>
+</body>
+</html>
